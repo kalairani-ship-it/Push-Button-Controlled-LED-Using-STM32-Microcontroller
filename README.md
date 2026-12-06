@@ -56,7 +56,3 @@ To interface a push button and an LED with an STM32 microcontroller and control 
 
 ## Result
 Thus, a push button was successfully interfaced with the STM32 microcontroller, and the LED was controlled based on the status of the push button.
-
-
-    Result
-Thus, a push button was successfully interfaced with the STM32 microcontroller, and the LED was controlled based on the status of the push butto
